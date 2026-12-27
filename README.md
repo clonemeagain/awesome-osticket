@@ -86,6 +86,7 @@ These are available in the download process now, simply select them when buildin
 * [Documentation](https://docs.osticket.com/) - Main documentation site.
 * [Search Forums](https://www.google.com.au/search?q=site%3Aosticket.com) - Many questions have already been answered.
 * [Youtube Installation Tutorial](https://www.youtube.com/watch?v=mblutpEstZ4) - Step by step demonstration of complete installation for v1.10.
+* [Monthly ticket export check](https://github.com/mic-david/osticket-export-month-check) - Compare ticket opening dates and reply dates with two sample tickets and a read-only SQL query.
 
 ## Development Resources
 
